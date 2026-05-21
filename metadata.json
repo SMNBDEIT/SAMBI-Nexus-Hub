@@ -1,0 +1,6 @@
+{
+  "name": "SAMBI Nexus Hub",
+  "description": "A high-end modern gaming portal for the SAMBI Ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
